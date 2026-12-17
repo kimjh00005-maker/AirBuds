@@ -1,0 +1,19 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="kr.hiddentech.airbuds" android:versionCode="10005" android:versionName="1.0-beta.5">
+    <uses-sdk android:minSdkVersion="31" android:targetSdkVersion="36"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_SCAN" android:usesPermissionFlags="neverForLocation"/>
+    <queries><package android:name="app.foldbuds.autoswitch"/><package android:name="com.apple.android.music"/><package android:name="com.samsung.android.soundassistant"/></queries>
+    <application android:label="AirBuds" android:icon="@mipmap/ic_launcher" android:roundIcon="@mipmap/ic_launcher" android:theme="@style/AirTheme" android:allowBackup="false" android:debuggable="false" android:usesCleartextTraffic="false">
+        <activity android:name=".MainActivity" android:launchMode="singleTop" android:exported="true"><intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter></activity>
+        <receiver android:name=".ChargeWidget" android:label="AirBuds · 케이스 배터리" android:exported="false"><intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter><meta-data android:name="android.appwidget.provider" android:resource="@xml/case_info"/></receiver>
+        <receiver android:name=".BootReceiver" android:exported="false"><intent-filter><action android:name="android.intent.action.BOOT_COMPLETED"/></intent-filter></receiver>
+        <service android:name=".MediaListener" android:label="AirBuds · 미디어 제어" android:exported="true" android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE"><intent-filter><action android:name="android.service.notification.NotificationListenerService"/></intent-filter></service>
+        <receiver android:name=".MediaButtonReceiver" android:label="AirBuds · Apple Music" android:exported="true" android:enabled="false"><intent-filter><action android:name="android.intent.action.MEDIA_BUTTON"/></intent-filter></receiver>
+        <service android:name=".WearService" android:foregroundServiceType="connectedDevice" android:exported="false"/>
+    </application>
+</manifest>

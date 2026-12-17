@@ -1,0 +1,6 @@
+<resources>
+    <color name="widget_panel">#FFFFFF</color>
+    <color name="widget_ink">#16181E</color>
+    <color name="widget_active">#1356CD</color>
+    <color name="widget_low">#565C67</color>
+</resources>

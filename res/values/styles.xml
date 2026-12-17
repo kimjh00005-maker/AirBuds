@@ -1,0 +1,41 @@
+<resources>
+    <style name="AirTheme" parent="AirLight"/>
+    <style name="AirLight" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#175AD9</item>
+        <item name="android:windowBackground">#F2F3F6</item>
+        <item name="android:windowSplashScreenBackground">#F2F3F6</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="android:alertDialogTheme">@style/AirLightDialog</item>
+    </style>
+    <style name="AirDark" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#97BCFF</item>
+        <item name="android:windowBackground">#08090B</item>
+        <item name="android:windowSplashScreenBackground">#08090B</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="android:alertDialogTheme">@style/AirDarkDialog</item>
+    </style>
+    <style name="AirLightDialog" parent="@android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#175AD9</item>
+        <item name="android:windowBackground">@drawable/dialog_light</item>
+        <item name="android:colorBackground">#FFFFFF</item>
+        <item name="android:textColorPrimary">#16181E</item>
+        <item name="android:textColorSecondary">#565C67</item>
+    </style>
+    <style name="AirDarkDialog" parent="@android:style/Theme.Material.Dialog.Alert">
+        <item name="android:colorAccent">#97BCFF</item>
+        <item name="android:windowBackground">@drawable/dialog_dark</item>
+        <item name="android:colorBackground">#191A1E</item>
+        <item name="android:textColorPrimary">#F4F5F7</item>
+        <item name="android:textColorSecondary">#B3B7C1</item>
+    </style>
+</resources>

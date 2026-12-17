@@ -1,0 +1,13 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+ android:id="@+id/case_panel" android:layout_width="match_parent" android:layout_height="match_parent"
+ android:orientation="vertical" android:gravity="center" android:background="@drawable/widget_bg"
+ android:paddingHorizontal="7dp" android:paddingVertical="3dp">
+ <LinearLayout android:orientation="horizontal" android:gravity="center" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+  <ImageView android:id="@+id/cradle" android:layout_width="0dp" android:layout_weight="2" android:layout_height="match_parent" android:scaleType="fitCenter" android:importantForAccessibility="no"/>
+  <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_weight="3" android:layout_height="match_parent" android:gravity="center">
+   <TextView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="2" android:text="충전 케이스" android:textStyle="bold" android:textColor="@color/widget_ink" android:includeFontPadding="false" android:gravity="center" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="8sp" android:autoSizeMaxTextSize="14sp" android:autoSizeStepGranularity="1sp" android:maxLines="1"/>
+   <TextView android:id="@+id/case_percent" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="3" android:text="미확인" android:gravity="center" android:textStyle="bold" android:includeFontPadding="false" android:textColor="@color/widget_active" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="10sp" android:autoSizeMaxTextSize="26sp" android:autoSizeStepGranularity="1sp" android:maxLines="1"/>
+  </LinearLayout>
+ </LinearLayout>
+ <TextView android:id="@+id/case_stamp" android:layout_width="match_parent" android:layout_height="16dp" android:gravity="center" android:maxLines="1" android:includeFontPadding="false" android:text="앱 열기" android:textColor="@color/widget_low" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="8sp" android:autoSizeMaxTextSize="11sp" android:autoSizeStepGranularity="1sp" />
+</LinearLayout>

@@ -1,0 +1,12 @@
+repositories {
+    mavenCentral { metadataSources { mavenPom(); artifact(); ignoreGradleMetadataRedirection() } }
+    google()
+}
+configurations { qa }
+dependencies {
+    qa 'junit:junit:4.13.2'
+    qa 'org.robolectric:robolectric:4.14.1'
+}
+tasks.register('getTestDeps') {
+    doLast { file('classpath').text = configurations.qa.asPath }
+}
